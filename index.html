@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>window.RB_BUILD_PLATFORM="none";</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Retro Bounce - a nostalgic 2D physics platformer: 60 levels across 6 worlds, power-ups, Time Trial, Endless, Challenges and a level editor.">
+<meta name="theme-color" content="#0D1120">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Retro Bounce</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" aria-label="Retro Bounce game area"></canvas>
+  <div id="screens"></div>
+  <div id="hud" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+  <div id="controls" class="hidden">
+    <div class="dpad">
+      <div class="vbtn" id="btn-left" role="button" aria-label="Move left"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></div>
+      <div class="vbtn" id="btn-right" role="button" aria-label="Move right"><svg viewBox="0 0 24 24"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></div>
+    </div>
+    <div class="vbtn primary" id="btn-jump" role="button" aria-label="Jump"><svg viewBox="0 0 24 24"><path d="M7.4 15.4 12 10.8l4.6 4.6L18 14l-6-6-6 6z"/></svg></div>
+  </div>
+  <div id="overlay" class="hidden"></div>
+  <div id="rotate-hint" class="hidden">Rotate your device to landscape for the best view</div>
+  <div id="ad-block" class="hidden"><div class="spinner"></div><div>Advertisement</div></div>
+  <div id="loading">
+    <img src="assets/img/logo.jpg" alt="Retro Bounce" class="loading-logo">
+    <div class="loading-bar"><div id="loading-fill"></div></div>
+    <div class="loading-credit">Created by Ehtisham Riaz, built with Ash</div>
+  </div>
+</div>
+<script src="js/core.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/save.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/input.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

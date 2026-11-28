@@ -1,0 +1,1804 @@
+[
+  {
+    "id": 1,
+    "worldId": 1,
+    "levelInWorld": 1,
+    "name": "Sunny Meadow",
+    "width": 1970.0,
+    "height": 970.0,
+    "targetTimeSec": 40,
+    "spawnX": 90.0,
+    "spawnY": 534.0,
+    "exitX": 1720.0,
+    "exitY": 466.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 560.0,
+        "w": 420.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 490.0,
+        "y": 520.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 920.0,
+        "y": 560.0,
+        "w": 420.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1410.0,
+        "y": 510.0,
+        "w": 380.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1970.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 210.0,
+        "y": 514.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 670.0,
+        "y": 474.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1130.0,
+        "y": 514.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1600.0,
+        "y": 464.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 126.0,
+        "y": 515.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 975.0,
+        "y": 532.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 2,
+    "worldId": 1,
+    "levelInWorld": 2,
+    "name": "First Hop",
+    "width": 2080.0,
+    "height": 970.0,
+    "targetTimeSec": 44,
+    "spawnX": 90.0,
+    "spawnY": 554.0,
+    "exitX": 1830.0,
+    "exitY": 436.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 400.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 760.0,
+        "y": 470.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1150.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1560.0,
+        "y": 480.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2080.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 160.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 540.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 910.0,
+        "y": 424.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1310.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1730.0,
+        "y": 434.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 484.0,
+        "y": 485.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 815.0,
+        "y": 442.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 3,
+    "worldId": 1,
+    "levelInWorld": 3,
+    "name": "Golden Arc",
+    "width": 2180.0,
+    "height": 970.0,
+    "targetTimeSec": 48,
+    "spawnX": 90.0,
+    "spawnY": 554.0,
+    "exitX": 1930.0,
+    "exitY": 466.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 430.0,
+        "y": 540.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 840.0,
+        "y": 500.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1250.0,
+        "y": 550.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1680.0,
+        "y": 510.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2180.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 170.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 590.0,
+        "y": 494.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1000.0,
+        "y": 454.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1420.0,
+        "y": 504.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1515.2,
+        "y": 468.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 1840.0,
+        "y": 464.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 614.0,
+        "y": 520.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 895.0,
+        "y": 472.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 4,
+    "worldId": 1,
+    "levelInWorld": 4,
+    "name": "Thorn Ditch",
+    "width": 2190.0,
+    "height": 970.0,
+    "targetTimeSec": 52,
+    "spawnX": 90.0,
+    "spawnY": 534.0,
+    "exitX": 1940.0,
+    "exitY": 466.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 560.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 380.0,
+        "y": 560.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 810.0,
+        "y": 510.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1240.0,
+        "y": 560.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1690.0,
+        "y": 510.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2190.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 514.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 550.0,
+        "y": 514.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 980.0,
+        "y": 464.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1420.0,
+        "y": 514.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1850.0,
+        "y": 464.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 526.0,
+        "y": 540.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 1378.0,
+        "y": 540.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 865.0,
+        "y": 482.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 912.0,
+        "y": 465.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 3,
+        "x": 1898.0,
+        "y": 405.0,
+        "type": "LIFE"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 5,
+    "worldId": 1,
+    "levelInWorld": 5,
+    "name": "Rubber Spring",
+    "width": 2280.0,
+    "height": 980.0,
+    "targetTimeSec": 56,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2030.0,
+    "exitY": 341.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 380.0,
+        "y": 600.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 550.0,
+        "y": 600.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 690.0,
+        "y": 460.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1060.0,
+        "y": 490.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1490.0,
+        "y": 520.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1660.0,
+        "y": 520.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 1800.0,
+        "y": 385.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2280.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 605.0,
+        "y": 505.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 830.0,
+        "y": 414.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1230.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1715.0,
+        "y": 425.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 1950.0,
+        "y": 339.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 1206.0,
+        "y": 470.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 605.0,
+        "y": 435.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1115.0,
+        "y": 462.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 6,
+    "worldId": 1,
+    "levelInWorld": 6,
+    "name": "Clover Ridge",
+    "width": 4140.0,
+    "height": 1005.0,
+    "targetTimeSec": 60,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 3890.0,
+    "exitY": 231.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 570.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 820.0,
+        "y": 625.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 990.0,
+        "y": 625.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 1130.0,
+        "y": 490.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1480.0,
+        "y": 490.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1890.0,
+        "y": 490.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 490.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 2200.0,
+        "y": 355.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2550.0,
+        "y": 355.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2980.0,
+        "y": 410.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3150.0,
+        "y": 410.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 3290.0,
+        "y": 275.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3640.0,
+        "y": 275.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 4140.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 560.0,
+        "y": 524.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1045.0,
+        "y": 530.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1260.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1640.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 395.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2330.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2720.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 9,
+        "x": 3205.0,
+        "y": 315.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 10,
+        "x": 3420.0,
+        "y": 229.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 11,
+        "x": 3800.0,
+        "y": 229.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 529.2,
+        "y": 550.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 1654.4,
+        "y": 470.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 2689.2,
+        "y": 335.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1045.0,
+        "y": 460.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1535.0,
+        "y": 462.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 3,
+        "x": 1576.0,
+        "y": 445.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 7,
+    "worldId": 1,
+    "levelInWorld": 7,
+    "name": "Bouncy Canyon",
+    "width": 3050.0,
+    "height": 1005.0,
+    "targetTimeSec": 64,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2800.0,
+    "exitY": 311.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 570.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 820.0,
+        "y": 625.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 990.0,
+        "y": 625.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 1130.0,
+        "y": 490.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1480.0,
+        "y": 490.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1890.0,
+        "y": 490.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 490.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 2200.0,
+        "y": 355.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2550.0,
+        "y": 355.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3050.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 560.0,
+        "y": 524.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1045.0,
+        "y": 530.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1260.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1640.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 395.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2330.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2710.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 529.2,
+        "y": 550.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 1654.4,
+        "y": 470.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1045.0,
+        "y": 460.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1535.0,
+        "y": 462.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 3,
+        "x": 1576.0,
+        "y": 445.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 8,
+    "worldId": 1,
+    "levelInWorld": 8,
+    "name": "Twin Spikes",
+    "width": 3480.0,
+    "height": 1005.0,
+    "targetTimeSec": 68,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 3230.0,
+    "exitY": 366.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 570.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 820.0,
+        "y": 625.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 990.0,
+        "y": 625.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 1130.0,
+        "y": 490.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1480.0,
+        "y": 490.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1890.0,
+        "y": 490.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 490.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 2200.0,
+        "y": 355.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2550.0,
+        "y": 355.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2980.0,
+        "y": 410.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3480.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 560.0,
+        "y": 524.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1045.0,
+        "y": 530.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1260.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1640.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 395.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2330.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2720.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 9,
+        "x": 3140.0,
+        "y": 364.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 529.2,
+        "y": 550.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 1654.4,
+        "y": 470.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 2689.2,
+        "y": 335.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1045.0,
+        "y": 460.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1535.0,
+        "y": 462.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 3,
+        "x": 1576.0,
+        "y": 445.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SPEED_BOOST"
+      }
+    ],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 9,
+    "worldId": 1,
+    "levelInWorld": 9,
+    "name": "Emerald Trail",
+    "width": 4140.0,
+    "height": 1005.0,
+    "targetTimeSec": 72,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 3890.0,
+    "exitY": 231.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 570.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 820.0,
+        "y": 625.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 990.0,
+        "y": 625.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 1130.0,
+        "y": 490.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1480.0,
+        "y": 490.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1890.0,
+        "y": 490.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 490.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 2200.0,
+        "y": 355.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2550.0,
+        "y": 355.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2980.0,
+        "y": 410.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3150.0,
+        "y": 410.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 3290.0,
+        "y": 275.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3640.0,
+        "y": 275.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 4140.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 560.0,
+        "y": 524.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1045.0,
+        "y": 530.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1260.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1640.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 395.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2330.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2720.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 9,
+        "x": 3205.0,
+        "y": 315.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 10,
+        "x": 3420.0,
+        "y": 229.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 11,
+        "x": 3800.0,
+        "y": 229.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 529.2,
+        "y": 550.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP",
+        "moving": true,
+        "moveDx": 60.0,
+        "moveDy": 0.0,
+        "moveSpeed": 1.5
+      },
+      {
+        "x": 1654.4,
+        "y": 470.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 2689.2,
+        "y": 335.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP",
+        "moving": true,
+        "moveDx": 60.0,
+        "moveDy": 0.0,
+        "moveSpeed": 1.5
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1045.0,
+        "y": 460.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1535.0,
+        "y": 462.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 3,
+        "x": 1576.0,
+        "y": 445.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 4,
+        "x": 2771.0,
+        "y": 250.0,
+        "type": "LIFE"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 10,
+    "worldId": 1,
+    "levelInWorld": 10,
+    "name": "Valley Summit",
+    "width": 3050.0,
+    "height": 1005.0,
+    "targetTimeSec": 76,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2800.0,
+    "exitY": 311.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 570.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 820.0,
+        "y": 625.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 990.0,
+        "y": 625.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 1130.0,
+        "y": 490.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1480.0,
+        "y": 490.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1890.0,
+        "y": 490.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 490.0,
+        "w": 110.0,
+        "h": 32.0,
+        "type": "RUBBER"
+      },
+      {
+        "x": 2200.0,
+        "y": 355.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2550.0,
+        "y": 355.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 3050.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 560.0,
+        "y": 524.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 1045.0,
+        "y": 530.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1260.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1640.0,
+        "y": 444.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 395.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2330.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2710.0,
+        "y": 309.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 529.2,
+        "y": 550.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP",
+        "moving": true,
+        "moveDx": 60.0,
+        "moveDy": 0.0,
+        "moveSpeed": 1.5
+      },
+      {
+        "x": 1654.4,
+        "y": 470.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1045.0,
+        "y": 460.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1535.0,
+        "y": 462.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 3,
+        "x": 1576.0,
+        "y": 445.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SUPER_BOUNCE"
+      }
+    ],
+    "hazards": [],
+    "isCustom": false
+  }
+]

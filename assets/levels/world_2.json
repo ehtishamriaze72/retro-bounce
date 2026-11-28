@@ -1,0 +1,1683 @@
+[
+  {
+    "id": 11,
+    "worldId": 2,
+    "levelInWorld": 1,
+    "name": "Steel Yard",
+    "width": 2790.0,
+    "height": 980.0,
+    "targetTimeSec": 48,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2540.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 1160.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR"
+      },
+      {
+        "x": 1570.0,
+        "y": 530.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDy": 60.0
+      },
+      {
+        "x": 1920.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2290.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2790.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1320.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1700.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2060.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2450.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1215.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 12,
+    "worldId": 2,
+    "levelInWorld": 2,
+    "name": "Conveyor Line",
+    "width": 2790.0,
+    "height": 980.0,
+    "targetTimeSec": 52,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2540.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 1160.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR",
+        "conveyorDir": -1
+      },
+      {
+        "x": 1570.0,
+        "y": 530.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDy": 60.0
+      },
+      {
+        "x": 1920.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2290.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2790.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1320.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1700.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2060.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2450.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1215.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 13,
+    "worldId": 2,
+    "levelInWorld": 3,
+    "name": "Piston Lift",
+    "width": 2830.0,
+    "height": 980.0,
+    "targetTimeSec": 56,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2580.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR"
+      },
+      {
+        "x": 1610.0,
+        "y": 530.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDy": 60.0
+      },
+      {
+        "x": 1960.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2330.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2830.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1740.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2100.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2490.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveSpeed": 1.8
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 14,
+    "worldId": 2,
+    "levelInWorld": 4,
+    "name": "Cracked Catwalk",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 60,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR",
+        "conveyorDir": -1
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 1.84
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 15,
+    "worldId": 2,
+    "levelInWorld": 5,
+    "name": "Sawmill Deck",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 64,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR"
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SHIELD"
+      }
+    ],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveDx": 85.0,
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 1.9200000000000002
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 16,
+    "worldId": 2,
+    "levelInWorld": 6,
+    "name": "Smelter Belt",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 68,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR",
+        "conveyorDir": -1
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveDx": 85.0,
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 2.0
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 17,
+    "worldId": 2,
+    "levelInWorld": 7,
+    "name": "Drone Foundry",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 72,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR"
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SPEED_BOOST"
+      }
+    ],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveDx": 85.0,
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 2.08
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 18,
+    "worldId": 2,
+    "levelInWorld": 8,
+    "name": "Gearworks",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 76,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR",
+        "conveyorDir": -1
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 3,
+        "x": 2242.0,
+        "y": 475.0,
+        "type": "LIFE"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveDx": 85.0,
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 2.16
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 19,
+    "worldId": 2,
+    "levelInWorld": 9,
+    "name": "Turbo Assembly",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 80,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR"
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveDx": 85.0,
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 2.24
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 20,
+    "worldId": 2,
+    "levelInWorld": 10,
+    "name": "Iron Reactor",
+    "width": 2930.0,
+    "height": 980.0,
+    "targetTimeSec": 84,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2680.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 220.0,
+        "h": 36.0,
+        "type": "MOVING",
+        "moveDx": 90.0
+      },
+      {
+        "x": 770.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 1200.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "CONVEYOR",
+        "conveyorDir": -1
+      },
+      {
+        "x": 1610.0,
+        "y": 580.0,
+        "w": 360.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2060.0,
+        "y": 580.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "BREAKABLE"
+      },
+      {
+        "x": 2430.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2930.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 500.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 940.0,
+        "y": 495.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1360.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1790.0,
+        "y": 498.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2200.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2590.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 456.0,
+        "y": 535.0,
+        "type": "BONUS"
+      },
+      {
+        "id": 2,
+        "x": 1255.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SHIELD"
+      }
+    ],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 918.0,
+        "y": 552.0,
+        "w": 44.0,
+        "h": 44.0,
+        "type": "ROTATING_SAW",
+        "moveDx": 85.0,
+        "moveSpeed": 1.8
+      },
+      {
+        "id": 2,
+        "x": 1772.0,
+        "y": 544.0,
+        "w": 36.0,
+        "h": 36.0,
+        "type": "MOVING_ENEMY",
+        "moveDx": 110.0,
+        "moveSpeed": 2.3200000000000003
+      }
+    ],
+    "isCustom": false
+  }
+]

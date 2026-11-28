@@ -1,0 +1,1806 @@
+[
+  {
+    "id": 31,
+    "worldId": 4,
+    "levelInWorld": 1,
+    "name": "Frost Trail",
+    "width": 2860.0,
+    "height": 980.0,
+    "targetTimeSec": 52,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2610.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1960.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2360.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2860.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1710.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2520.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 1686.0,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 32,
+    "worldId": 4,
+    "levelInWorld": 2,
+    "name": "Glacier Slide",
+    "width": 2860.0,
+    "height": 980.0,
+    "targetTimeSec": 56,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2610.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1960.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2360.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2860.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1710.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2115.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2520.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 1686.0,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [],
+    "isCustom": false
+  },
+  {
+    "id": 33,
+    "worldId": 4,
+    "levelInWorld": 3,
+    "name": "Cracking Shelf",
+    "width": 2880.0,
+    "height": 980.0,
+    "targetTimeSec": 60,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2630.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2380.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2880.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2135.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2540.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 34,
+    "worldId": 4,
+    "levelInWorld": 4,
+    "name": "Icicle Drop",
+    "width": 2880.0,
+    "height": 980.0,
+    "targetTimeSec": 64,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2630.0,
+    "exitY": 536.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2380.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2880.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2135.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2540.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      },
+      {
+        "x": 2126.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SHIELD"
+      }
+    ],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 35,
+    "worldId": 4,
+    "levelInWorld": 5,
+    "name": "Aurora Ridge",
+    "width": 3230.0,
+    "height": 980.0,
+    "targetTimeSec": 68,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2980.0,
+    "exitY": 486.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2370.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2730.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 3230.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2250.0,
+        "y": 475.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2510.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2890.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      },
+      {
+        "id": 2,
+        "x": 2130.0,
+        "y": 370.0,
+        "w": 120.0,
+        "h": 260.0,
+        "type": "WIND_TUNNEL",
+        "forceX": 210.0,
+        "forceY": -1320.0
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 36,
+    "worldId": 4,
+    "levelInWorld": 6,
+    "name": "Blizzard Gap",
+    "width": 3230.0,
+    "height": 980.0,
+    "targetTimeSec": 72,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2980.0,
+    "exitY": 486.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2370.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2730.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 3230.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2250.0,
+        "y": 475.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2510.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2890.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      },
+      {
+        "id": 2,
+        "x": 2130.0,
+        "y": 370.0,
+        "w": 120.0,
+        "h": 260.0,
+        "type": "WIND_TUNNEL",
+        "forceX": 210.0,
+        "forceY": -1320.0
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 37,
+    "worldId": 4,
+    "levelInWorld": 7,
+    "name": "Permafrost Run",
+    "width": 3230.0,
+    "height": 980.0,
+    "targetTimeSec": 76,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2980.0,
+    "exitY": 486.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2370.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2730.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 3230.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2250.0,
+        "y": 475.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2510.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2890.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      },
+      {
+        "id": 2,
+        "x": 2130.0,
+        "y": 370.0,
+        "w": 120.0,
+        "h": 260.0,
+        "type": "WIND_TUNNEL",
+        "forceX": 210.0,
+        "forceY": -1320.0
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 38,
+    "worldId": 4,
+    "levelInWorld": 8,
+    "name": "Avalanche Pass",
+    "width": 3230.0,
+    "height": 980.0,
+    "targetTimeSec": 80,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2980.0,
+    "exitY": 486.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2370.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2730.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 3230.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2250.0,
+        "y": 475.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2510.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2890.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SHIELD"
+      }
+    ],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      },
+      {
+        "id": 2,
+        "x": 2130.0,
+        "y": 370.0,
+        "w": 120.0,
+        "h": 260.0,
+        "type": "WIND_TUNNEL",
+        "forceX": 210.0,
+        "forceY": -1320.0
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 39,
+    "worldId": 4,
+    "levelInWorld": 9,
+    "name": "Frozen Spire",
+    "width": 3230.0,
+    "height": 980.0,
+    "targetTimeSec": 84,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2980.0,
+    "exitY": 486.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2370.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2730.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 3230.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2250.0,
+        "y": 475.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2510.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2890.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      },
+      {
+        "id": 2,
+        "x": 2130.0,
+        "y": 370.0,
+        "w": 120.0,
+        "h": 260.0,
+        "type": "WIND_TUNNEL",
+        "forceX": 210.0,
+        "forceY": -1320.0
+      }
+    ],
+    "isCustom": false
+  },
+  {
+    "id": 40,
+    "worldId": 4,
+    "levelInWorld": 10,
+    "name": "Peak Zero",
+    "width": 3230.0,
+    "height": 980.0,
+    "targetTimeSec": 88,
+    "spawnX": 90.0,
+    "spawnY": 574.0,
+    "exitX": 2980.0,
+    "exitY": 486.0,
+    "platforms": [
+      {
+        "x": -32.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1400.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 0.0,
+        "y": 600.0,
+        "w": 300.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 390.0,
+        "y": 580.0,
+        "w": 310.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 790.0,
+        "y": 580.0,
+        "w": 260.0,
+        "h": 36.0,
+        "type": "DISAPPEARING"
+      },
+      {
+        "x": 1140.0,
+        "y": 580.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1550.0,
+        "y": 580.0,
+        "w": 340.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 1980.0,
+        "y": 580.0,
+        "w": 160.0,
+        "h": 36.0,
+        "type": "NORMAL"
+      },
+      {
+        "x": 2370.0,
+        "y": 530.0,
+        "w": 280.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 2730.0,
+        "y": 530.0,
+        "w": 320.0,
+        "h": 36.0,
+        "type": "ICE"
+      },
+      {
+        "x": 3230.0,
+        "y": -200.0,
+        "w": 32.0,
+        "h": 1600.0,
+        "type": "NORMAL"
+      }
+    ],
+    "rings": [
+      {
+        "id": 1,
+        "x": 150.0,
+        "y": 554.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 2,
+        "x": 545.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 3,
+        "x": 920.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 4,
+        "x": 1300.0,
+        "y": 534.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 5,
+        "x": 1771.0,
+        "y": 528.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 6,
+        "x": 2250.0,
+        "y": 475.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 7,
+        "x": 2510.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      },
+      {
+        "id": 8,
+        "x": 2890.0,
+        "y": 484.0,
+        "radius": 26.0,
+        "required": true
+      }
+    ],
+    "spikes": [
+      {
+        "x": 536.5,
+        "y": 560.0,
+        "w": 48.0,
+        "h": 20.0,
+        "direction": "UP"
+      }
+    ],
+    "crystals": [
+      {
+        "id": 1,
+        "x": 1195.0,
+        "y": 552.0,
+        "type": "CHECKPOINT"
+      },
+      {
+        "id": 2,
+        "x": 1236.0,
+        "y": 535.0,
+        "type": "BONUS"
+      }
+    ],
+    "sizePads": [],
+    "powerUps": [
+      {
+        "id": 1,
+        "x": 105.0,
+        "y": 566.0,
+        "type": "SUPER_BOUNCE"
+      }
+    ],
+    "hazards": [
+      {
+        "id": 1,
+        "x": 1672.8,
+        "y": 360.0,
+        "w": 40.0,
+        "h": 40.0,
+        "type": "FALLING_ROCK",
+        "moveSpeed": 2.2
+      },
+      {
+        "id": 2,
+        "x": 2130.0,
+        "y": 370.0,
+        "w": 120.0,
+        "h": 260.0,
+        "type": "WIND_TUNNEL",
+        "forceX": 210.0,
+        "forceY": -1320.0
+      }
+    ],
+    "isCustom": false
+  }
+]
